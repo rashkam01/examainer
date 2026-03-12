@@ -1,0 +1,19 @@
+from fastapi import APIRouter
+from app.services.evaluation_service import evaluation_service
+
+router = APIRouter()
+
+
+@router.get("/")
+def root():
+    return {"message": "Examainer API running"}
+
+
+@router.get("/health")
+def health():
+    return {"status": "ok"}
+
+
+@router.post("/evaluate")
+def evaluate(text: str):
+    return evaluation_service.evaluate_text(text)

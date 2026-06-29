@@ -1,0 +1,42 @@
+[
+  {
+    "exam": "dtz",
+    "level": "b1",
+    "module": "writing",
+    "time_limit_minutes": 30,
+
+    "tasks": [
+      {
+        "task_id": 1,
+
+        "options": [
+
+          {
+            "option_id": 1,
+            "type": "formal",
+            "situation": "Sie möchten einen Erste-Hilfe-Kurs machen und schreiben eine E-Mail an Herrn Schmidt.",
+            "bullet_points": [
+              "Warum Sie einen Erste-Hilfe-Kurs machen möchten",
+              "Ihre Erfahrungen",
+              "Dauer und Termine",
+              "Kosten"
+            ]
+          },
+
+          {
+            "option_id": 2,
+            "type": "informal",
+            "situation": "Ihr Bekannter Herr Litwicki fährt in den Urlaub und bittet Sie, sich um seinen Garten zu kümmern.",
+            "bullet_points": [
+              "Hilfe zusagen",
+              "Ihre Aufgaben",
+              "Werkzeug",
+              "Wie oft"
+            ]
+          }
+
+        ]
+      }
+    ]
+  }
+]

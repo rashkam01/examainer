@@ -1,0 +1,92 @@
+{"exam":"dtz",
+"module":"writing",
+"level_expected":"b1",
+"level_estimate":"a1",
+"task_id":1,
+"option_id":1,
+"text":"Sehr geehrter Herr Schmidt, ich möchte einen Erste-Hilfe-Kurs machen. 
+Ich habe viele Erfahrungen mit Erste-Hilfe. Wann Kurs beginnen? 
+Wie viel Kurs kosten? Vielen Dank. MfG Antonio Martin",
+"score":
+{"task_completion":1,"coherence":1,"appropriateness":1,"grammar_vocab":1,"total":4},
+"notes":"Very short, limited grammar, A1 level"}
+
+{"exam":"dtz",
+"module":"writing",
+"level_expected":"b1",
+"level_estimate":"a2",
+"task_id":1,
+"option_id":1,
+"text":"Sehr geehrter Herr Schmidt, im Internet habe ich gelesen, dass es im Weiterbildungszentrum einen Erste-Hilfe-Kurs gibt. 
+Ich interessiere mich dafür, weil ich Menschen helfen will. 
+Schicken Sie mir bitte Informationen zum Kurs. 
+Wann sind Termine und Dauer? Wie viel kostet der Kurs? Haben Sie Angebote? Liebe Grüße Felix Lutvinko",
+"score":{"task_completion":2,"coherence":2,"appropriateness":2,"grammar_vocab":2,"total":8},
+"notes":"A2 level, simple but complete"}
+
+{"exam":"dtz",
+"module":"writing",
+"level_expected":"b1",
+"level_estimate":"b1",
+"task_id":1,
+"option_id":1,
+"text":"Sehr geehrter Herr Schmidt, ich schreibe Ihnen wegen des Erste-Hilfe-Kurses. 
+Ich habe von einem Bekannten gehört, dass dieser Kurs bei Ihrem Weiterbildungszentrum angeboten wird. 
+Ich möchte den Kurs machen, weil ich einmal eine schlechte Erfahrung hatte und helfen möchte. 
+Können Sie mir bitte schreiben, wann der Kurs beginnt und wie lange er dauert? 
+Außerdem möchte ich wissen, wie viel der Kurs kostet. 
+Mit freundlichen Grüßen Markus Ortell",
+"score":{"task_completion":3,"coherence":3,"appropriateness":3,"grammar_vocab":3,"total":12},
+"notes":"Good B1 level, complete and correct"}
+
+{"exam":"dtz",
+"module":"writing",
+"level_expected":"b1",
+"level_estimate":"a1",
+"task_id":1,"option_id":2,
+"text":"Hallo Litwicki, ich fahre am Samstag in den Urlaub. 
+Kannst du sich um seinen Garten kümmern? Du musst Wasser für Pflanzen und schneiden. Hast du Werkzeug? Komm oft. Danke, Tom.",
+"score":{"task_completion":1,"coherence":1,"appropriateness":1,"grammar_vocab":1,"total":4},
+"notes":"Very basic structure, A1 level"}
+
+{"exam":"dtz",
+"module":"writing",
+"level_expected":"b1",
+"level_estimate":"a2",
+"task_id":1,
+"option_id":2,
+"text":"Liebe Herr Litwicki, ich habe Ihre E-Mail gelesen. 
+Sie fahren in den Urlaub und brauchen Hilfe mit dem Garten. 
+Ich kann helfen. Was kann ich machen? Haben Sie Werkzeug? Wie oft kann ich kommen? Grüße Franz",
+"score":{"task_completion":2,"coherence":2,"appropriateness":2,"grammar_vocab":2,"total":8},
+"notes":"Simple but understandable A2 level"}
+
+{"exam":"dtz",
+"module":"writing",
+"level_expected":"b1",
+"level_estimate":"b1",
+"task_id":1,
+"option_id":2,
+"text":"Lieber Herr Litwicki, ich habe schon Ihre gestrige E-Mail gesehen. 
+Obwohl ich viel Arbeit habe, helfe ich Ihnen gerne. 
+Sie wissen, wie ich Ihren Garten mag. 
+Es ist selbstverständlich, dass ich die Blumen gieße. 
+Könnten Sie mir bitte sagen, welche Aufgaben ich noch erledigen soll? 
+Wenn ja, schreiben Sie mir bitte, wo ich die Werkzeuge für Gartenarbeit finden kann und ob ich dafür die Schlüssel haben soll. 
+Zum Schluss habe ich noch eine Frage: Wie oft soll ich mich um Ihren Garten kümmern? 
+Ich freue mich auf Ihre Antwort und wünsche Ihnen einen schönen Urlaub. 
+Liebe Grüße Luisa Adam",
+"score":{"task_completion":3,"coherence":3,"appropriateness":3,"grammar_vocab":3,"total":12},
+"notes":"Good B1 structure and vocabulary"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":1,"text":"Sehr geehrter Herr Schmidt, ich möchte einen Erste Hilfe Kurs machen weil ich helfen will. Ich habe wenig Erfahrung aber ich will lernen. Bitte sagen Sie wann der Kurs ist und wie lange er dauert. Ich möchte auch wissen wie viel kostet der Kurs. Vielen Dank","score":{"task_completion":2,"coherence":2,"appropriateness":2,"grammar_vocab":1,"total":7},"notes":"A2 level, simple grammar"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"b1","task_id":1,"option_id":1,"text":"Sehr geehrter Herr Schmidt, ich interessiere mich für den Erste Hilfe Kurs in Ihrem Weiterbildungszentrum. Ich möchte teilnehmen, weil ich in meinem Beruf oft mit Menschen arbeite und helfen möchte. Ich habe schon einmal einen Kurs gemacht, aber das ist lange her. Können Sie mir bitte mitteilen, wie lange der Kurs dauert und wann die nächsten Termine sind? Außerdem möchte ich wissen, wie hoch die Kosten sind. Mit freundlichen Grüßen Daniel Weber","score":{"task_completion":3,"coherence":3,"appropriateness":3,"grammar_vocab":3,"total":12},"notes":"Strong B1"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":1,"text":"Sehr geehrter Herr Schmidt, ich möchte einen Erste Hilfe Kurs machen, weil ich anderen helfen möchte. Ich habe keine Erfahrung, aber ich möchte lernen. Können Sie mir bitte sagen, wann der Kurs beginnt und wie lange er dauert? Vielen Dank","score":{"task_completion":1,"coherence":2,"appropriateness":2,"grammar_vocab":2,"total":7},"notes":"Missing LP4"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":1,"text":"Sehr geehrter Herr Schmidt, ich will machen ein Erste Hilfe Kurs weil ich wollen helfen Menschen. Ich habe keine viel Erfahrung aber ich möchte lernen. Wann der Kurs beginnen und wie lange er? Wie viel kostet der Kurs? Danke","score":{"task_completion":2,"coherence":1,"appropriateness":2,"grammar_vocab":1,"total":6},"notes":"Grammar errors"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":1,"text":"Hallo Herr Schmidt, ich will einen Erste Hilfe Kurs machen. Ich finde das wichtig und ich möchte lernen. Wann ist der Kurs und wie lange dauert er? Wie viel kostet das? Danke","score":{"task_completion":2,"coherence":2,"appropriateness":1,"grammar_vocab":2,"total":7},"notes":"Wrong tone"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a1","task_id":1,"option_id":1,"text":"Sehr geehrter Herr Schmidt, ich will Kurs machen. Wann Kurs? Wie viel kostet? Danke","score":{"task_completion":1,"coherence":1,"appropriateness":1,"grammar_vocab":1,"total":4},"notes":"Too short"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":2,"text":"Lieber Herr Litwicki, ich habe Ihre Mail gelesen. Ich kann helfen mit Garten. Ich kann Blumen gießen und sauber machen. Haben Sie Werkzeug für mich? Wie oft soll ich kommen? Viele Grüße","score":{"task_completion":2,"coherence":2,"appropriateness":2,"grammar_vocab":1,"total":7},"notes":"Weak A2"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"b1","task_id":1,"option_id":2,"text":"Lieber Herr Litwicki, vielen Dank für Ihre Nachricht. Natürlich kann ich mich um Ihren Garten kümmern, während Sie im Urlaub sind. Ich kann die Blumen gießen und auch den Rasen schneiden, wenn nötig. Bitte sagen Sie mir, wo die Werkzeuge sind. Außerdem möchte ich wissen, wie oft ich kommen soll. Ich wünsche Ihnen einen schönen Urlaub. Viele Grüße Stefan","score":{"task_completion":3,"coherence":3,"appropriateness":3,"grammar_vocab":3,"total":12},"notes":"Strong B1"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":2,"text":"Lieber Herr Litwicki, ich helfe dir gern mit dem Garten. Ich kann die Pflanzen gießen und sauber machen. Wie oft soll ich kommen? Ich hoffe du hast einen schönen Urlaub. Viele Grüße","score":{"task_completion":1,"coherence":2,"appropriateness":2,"grammar_vocab":2,"total":7},"notes":"Missing LP3"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":2,"text":"Lieber Herr Litwicki, ich kann helfen mit dein Garten. Ich mache Wasser für Blumen und schneiden Gras. Wo ist Werkzeug? Wie oft ich kommen soll? Gute Urlaub","score":{"task_completion":2,"coherence":1,"appropriateness":2,"grammar_vocab":1,"total":6},"notes":"Grammar mistakes"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a2","task_id":1,"option_id":2,"text":"Sehr geehrter Herr Litwicki, ich habe Ihre Nachricht gelesen. Ich kann Ihnen helfen und den Garten pflegen. Ich kann die Blumen gießen und den Garten sauber machen. Haben Sie Werkzeug für mich? Wie oft soll ich kommen? Mit freundlichen Grüßen","score":{"task_completion":2,"coherence":2,"appropriateness":1,"grammar_vocab":2,"total":7},"notes":"Wrong tone"}
+{"exam":"dtz","module":"writing","level_expected":"b1","level_estimate":"a1","task_id":1,"option_id":2,"text":"Hallo, ich helfe mit Garten. Ich komme jeden Tag. Danke","score":{"task_completion":1,"coherence":1,"appropriateness":1,"grammar_vocab":1,"total":4},"notes":"Too short"}
